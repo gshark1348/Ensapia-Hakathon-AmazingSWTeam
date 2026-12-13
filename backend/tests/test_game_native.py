@@ -20,6 +20,7 @@ from backend.app import create_app
 from backend.catalog import load_items
 from backend.profiles import DemoProfileProvider, ProfileError, TradeBuilder, resolve_wishlist
 from backend.service import TradeService
+from backend.sources import STATIC, knowledge_sources, load_knowledge
 from backend.tests.test_final_hardening import Personalizer
 from contracts import ContractValidator
 
@@ -751,6 +752,27 @@ class BuddyVoice(Flow):
         for scenario in ("single_copy", "low_level", "not_friends"):
             self.assertIn("수 없어요", seen[scenario])
             self.assertFalse(self.advice(scenario)["can_send"])
+
+    def test_the_avatar_goes_by_its_korean_game_name(self):
+        # The Korean game writes the avatar as 홈 (official help: "홈 레벨 10 이상"); 호무 is the
+        # Japanese reading. Nothing a user sees may carry the old word: the screens, what the buddy
+        # says, the rule checks and the evidence list, which is read from the community-knowledge file.
+        old = "호무"
+        self.assertIn("홈 레벨이 아직 10이 안 돼서", self.advice("low_level")["companion"]["lines"][0])
+        for page in ("play.html", "play.js", "tech.html", "tech.js", "index.html", "app.js"):
+            self.assertNotIn(old, (ROOT / "frontend" / page).read_text(encoding="utf-8"), page)
+        bodies = [self.client.get(path).json() for path in
+                  ("/api/game/bootstrap", "/api/game/partners/demo-u08", "/api/tech/profiles", "/api/presets")]
+        for scenario in SCENARIOS:
+            bodies.append(self.advice(scenario))
+            bodies.append(self.trace())
+        for preset in self.client.get("/api/presets").json()["presets"]:     # the earlier dashboard (/classic)
+            bodies.append(self.post("/api/analyze", preset["trade_request"]))
+        for body in bodies:
+            self.assertNotIn(old, json.dumps(body, ensure_ascii=False))
+        for table in (companion.OFFICIAL_LINES, companion.INTRO_LINES):
+            self.assertNotIn(old, json.dumps([lines for lines in table.values()], ensure_ascii=False))
+        self.assertNotIn(old, json.dumps({**STATIC, **knowledge_sources(load_knowledge())}, ensure_ascii=False))
 
     def test_a_bundle_is_not_blamed_as_a_whole(self):
         # Two wishlist items and one that is not: only "one of them" breaks "위시템만 받아요".

@@ -200,7 +200,7 @@ $env:LIVLY_ANALYZER = "패키지.모듈:analyze"     # 함수, 또는 .analyze()
 ```powershell
 .venv\Scripts\python -m pip install -r backend/requirements-dev.txt
 .venv\Scripts\python -m unittest discover -s tests -v                  # 계약·ML 88개 (ML 의존성이 없으면 일부 건너뜀)
-.venv\Scripts\python -m unittest discover -s backend/tests -t . -v     # 웹 서비스 124개
+.venv\Scripts\python -m unittest discover -s backend/tests -t . -v     # 웹 서비스 125개
 ```
 
 `backend/tests/test_game_native.py`의 일부는 번들 v2 모델을 직접 불러 확인하며, ML 의존성이나 모델 파일이 없으면 건너뛴다.

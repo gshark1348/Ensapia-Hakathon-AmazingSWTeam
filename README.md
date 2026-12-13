@@ -4,12 +4,14 @@ ENSAPIA × 가천대학교 AI 해커톤 · 팀 위대한숲웨팟 · 비공식 �
 
 [![Release QA](https://github.com/gshark1348/Ensapia-Hakathon-AmazingSWTeam/actions/workflows/q6-release.yml/badge.svg?branch=main)](https://github.com/gshark1348/Ensapia-Hakathon-AmazingSWTeam/actions/workflows/q6-release.yml)
 
+**공개 데모**: https://livly-trade-helper.onrender.com ([기술 시연 모드](https://livly-trade-helper.onrender.com/tech)). 무료 서버라 한동안 접속이 없었다면 첫 화면이 뜨기까지 1분쯤 걸릴 수 있다.
+
 > **교환의 설렘은 유지하고, 교환의 부담은 줄인다.**
 
 리블리 아일랜드(Livly Island)의 아이템 교환을 곁에서 함께 살펴보는 도우미 캐릭터다. 이용자가 교환 상대와 아이템을 고르면, 화면 뒤에서 공식 교환 조건과 상대의 마이룰을 확인하고 서로 다른 교환 관점 8가지를 학습한 모델이 그 제안을 살펴본다. 캐릭터는 그 결과를 점수나 리포트로 보여 주지 않고 한두 문장으로 건넨다. 교환을 보낼지는 언제나 이용자가 정한다.
 
 <p align="center">
-  <img src="qa/final-presentation/screenshots/desktop_03_bundle_advice.png" alt="교환 도우미 화면. 왼쪽에 교환 상대 하루치님의 마이룰과 위시리스트, 내가 보낼 나무 한 개와 받을 아이템 세 개, 양쪽 가방이 있고 오른쪽에 도우미 캐릭터가 두 문장으로 조언한다" width="820">
+  <img src="qa/final-submission/screenshots/desktop_03_bundle_advice.png" alt="교환 도우미 화면. 왼쪽에 교환 상대 하루치님의 마이룰과 위시리스트, 내가 보낼 나무 한 개와 받을 아이템 세 개, 양쪽 가방이 있고 오른쪽에 도우미 캐릭터가 두 문장으로 조언한다" width="820">
 </p>
 
 > **AI는 복잡하게 생각하되, 사용자에게는 가볍게 이야기한다.**
@@ -82,24 +84,24 @@ ENSAPIA × 가천대학교 AI 해커톤 · 팀 위대한숲웨팟 · 비공식 �
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="qa/final-presentation/screenshots/desktop_01_friends.png" alt="친구 목록 화면. 교환 상대 아홉 명과 인사하는 도우미 캐릭터">
+      <img src="qa/final-submission/screenshots/desktop_01_friends.png" alt="친구 목록 화면. 교환 상대 아홉 명과 인사하는 도우미 캐릭터">
       <br><b>① 교환 상대를 고른다</b>
       <br>친구 목록에서 상대를 고른다. 아직 친구가 아니거나 홈 레벨이 낮아 교환할 수 없는 상대는 미리 표시된다.
     </td>
     <td width="50%" valign="top">
-      <img src="qa/final-presentation/screenshots/desktop_02_partner_profile_loaded.png" alt="상대를 고른 직후의 화면. 하루치님의 마이룰 원문과 위시리스트, 양쪽 가방이 나타나고 캐릭터가 내 가방에 하루치님이 찾던 아이템이 네 개 있다고 말한다">
+      <img src="qa/final-submission/screenshots/desktop_02_partner_profile_loaded.png" alt="상대를 고른 직후의 화면. 하루치님의 마이룰 원문과 위시리스트, 양쪽 가방이 나타나고 캐릭터가 내 가방에 하루치님이 찾던 아이템이 네 개 있다고 말한다">
       <br><b>② 위시리스트와 마이룰이 자동으로 들어온다</b>
       <br>상대의 마이룰 원문과 위시리스트가 나타나고, 내 가방에는 상대가 찾는 아이템이 표시된다. 캐릭터가 먼저 읽고 알려 준다.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="qa/final-presentation/screenshots/desktop_04_bundle_more.png" alt="아이템을 고른 화면. 캐릭터의 두 문장 아래에 조금 더 알려 줘를 눌러 펼친 설명 두 줄이 보인다">
+      <img src="qa/final-submission/screenshots/desktop_04_bundle_more.png" alt="아이템을 고른 화면. 캐릭터의 두 문장 아래에 조금 더 알려 줘를 눌러 펼친 설명 두 줄이 보인다">
       <br><b>③ 아이템을 고르면 ④ 캐릭터가 조언한다</b>
       <br>양쪽 가방에서 주고받을 아이템을 고르면 캐릭터가 한두 문장으로 말한다. 더 궁금할 때만 "조금 더 알려 줘"를 누른다.
     </td>
     <td width="50%" valign="top">
-      <img src="qa/final-presentation/screenshots/desktop_05_preference_question.png" alt="교환을 신청한 뒤의 화면. 캐릭터가 집사님은 이번 교환이 마음에 드세요라고 묻고 답 세 가지가 나타난다">
+      <img src="qa/final-submission/screenshots/desktop_05_preference_question.png" alt="교환을 신청한 뒤의 화면. 캐릭터가 집사님은 이번 교환이 마음에 드세요라고 묻고 답 세 가지가 나타난다">
       <br><b>⑤ 이용자가 결정하고 ⑥ 캐릭터가 묻고 반응한다</b>
       <br>신청을 보내면 캐릭터가 이번 교환이 마음에 드는지 묻는다. 그 답만 개인화에 반영하고, 교환 결과에는 캐릭터가 함께 반응한다.
     </td>
@@ -134,9 +136,9 @@ ENSAPIA × 가천대학교 AI 해커톤 · 팀 위대한숲웨팟 · 비공식 �
 신청을 보내면 캐릭터가 "집사님은 이번 교환이 마음에 드세요?"라고 묻는다(질문이 잦지 않도록 매번 묻지는 않는다). "마음에 들어요!"나 "제 취향은 아니에요."라고 답하면 그 답이 개인화에 반영되고, "아직 잘 모르겠어요."는 반영하지 않는다. 교환 결과가 정해지면 캐릭터가 "교환이 이루어졌어요! 잘됐네요, 집사님!"처럼 함께 반응한다. 시연에서는 실제 상대가 없으므로 상대의 답을 이용자가 직접 고른다.
 
 <p align="center">
-  <img src="qa/final-presentation/screenshots/mobile_03_bundle_advice.png" alt="모바일 화면의 같은 교환. 화면 아래에 캐릭터와 말풍선이 떠 있다" width="250">
-  <img src="qa/final-presentation/screenshots/mobile_05_preference_question.png" alt="모바일 화면에서 신청 뒤 캐릭터가 이번 교환이 마음에 드는지 묻는 모습" width="250">
-  <img src="qa/final-presentation/screenshots/mobile_07_result_reaction.png" alt="모바일 화면에서 교환이 이루어지자 캐릭터가 함께 기뻐하는 모습" width="250">
+  <img src="qa/final-submission/screenshots/mobile_03_bundle_advice.png" alt="모바일 화면의 같은 교환. 화면 아래에 캐릭터와 말풍선이 떠 있다" width="250">
+  <img src="qa/final-submission/screenshots/mobile_05_preference_question.png" alt="모바일 화면에서 신청 뒤 캐릭터가 이번 교환이 마음에 드는지 묻는 모습" width="250">
+  <img src="qa/final-submission/screenshots/mobile_07_result_reaction.png" alt="모바일 화면에서 교환이 이루어지자 캐릭터가 함께 기뻐하는 모습" width="250">
 </p>
 
 ### 상황에 따라 달라지는 말
@@ -151,8 +153,8 @@ ENSAPIA × 가천대학교 AI 해커톤 · 팀 위대한숲웨팟 · 비공식 �
 | 덧붙일 말이 없을 때 | "와, 밤나무집사님이 찾던 나무예요!" |
 
 <p align="center">
-  <img src="qa/final-presentation/screenshots/desktop_09_required_myrule_conflict.png" alt="필수 마이룰과 어긋난 제안. 캐릭터가 하루치님은 위시템만 받는다고 분명히 알려 주고 마이룰의 해당 문장이 강조되어 있다" width="410">
-  <img src="qa/final-presentation/screenshots/desktop_10_official_condition.png" alt="공식 교환 조건에 맞지 않는 제안. 캐릭터가 상대의 홈 레벨이 10이 안 된다고 알려 주고 신청 버튼이 꺼져 있다" width="410">
+  <img src="qa/final-submission/screenshots/desktop_09_required_myrule_conflict.png" alt="필수 마이룰과 어긋난 제안. 캐릭터가 하루치님은 위시템만 받는다고 분명히 알려 주고 마이룰의 해당 문장이 강조되어 있다" width="410">
+  <img src="qa/final-submission/screenshots/desktop_10_official_condition.png" alt="공식 교환 조건에 맞지 않는 제안. 캐릭터가 상대의 홈 레벨이 10이 안 된다고 알려 주고 신청 버튼이 꺼져 있다" width="410">
 </p>
 
 ## 4. 핵심 기능 및 차별점
@@ -388,7 +390,7 @@ v2는 합의 구간의 정확도를 조금 내주고 페르소나 사이의 차�
 
 | 항목 | 결과 |
 | --- | --- |
-| 자동 테스트 | 212건 통과 (계약·ML 88건, 웹 서비스 124건) |
+| 자동 테스트 | 213건 통과 (계약·ML 88건, 웹 서비스 125건) |
 | 캐릭터 대사 검증 | 대사 선정 규칙을 상황별로 확인하는 테스트와, 실제 v2 모델로 무작위 교환 400건(시드 고정)을 돌려 확인하는 테스트가 웹 서비스 테스트에 들어 있다. "생각이 갈릴 수 있다"는 말은 판단이 실제로 엇갈릴 때만, "망설이는 분도 있을 것 같다"는 말은 판단이 대체로 거절 쪽일 때만, 걸리는 데가 없다는 말은 양쪽 입장의 집계가 모두 긍정일 때만 나오는지, 이유로 든 차이가 모두 모델 출력의 방향과 맞는지, 위반이 있을 때 다른 이야기를 섞지 않는지, 금지한 표현이 없는지를 본다 |
 | 실제 브라우저 회귀 테스트 | [tests/browser_release_smoke.py](tests/browser_release_smoke.py) 통과 (실제 v2 모델). 일반 모드를 데스크톱과 모바일 화면에서 따라가며 위의 이용 예와 반대 방향 묶음 교환, 필수 마이룰 위반, 공식 조건 미충족을 직접 구성하고, 기술 시연 모드에서 같은 교환의 대사 근거·8종 판단·가중치 표시를 확인한다 |
 | 일반 화면의 정보 경계 | 일반 모드 API 응답에 점수, 확률, 가중치, 성향 판단이 들어 있지 않은지 자동 테스트로 확인한다 |
@@ -419,12 +421,12 @@ v2는 합의 구간의 정확도를 조금 내주고 페르소나 사이의 차�
 | 개인화 | "집사님은 이번 교환이 마음에 드세요?" | 답하기 전후의 8종 가중치와 변화량 |
 
 <p align="center">
-  <img src="qa/final-presentation/screenshots/desktop_03_bundle_advice.png" alt="일반 모드: 캐릭터가 두 문장으로 조언한다" width="410">
-  <img src="qa/final-presentation/screenshots/desktop_12_tech_voice.png" alt="기술 시연 모드: 같은 교환의 대사와 선택 근거. 양쪽의 차이, 그 차이를 먼저 보는 성향, 그 성향의 방향, 방향 일치 여부를 표로 보여 준다" width="410">
+  <img src="qa/final-submission/screenshots/desktop_03_bundle_advice.png" alt="일반 모드: 캐릭터가 두 문장으로 조언한다" width="410">
+  <img src="qa/final-submission/screenshots/desktop_12_tech_voice.png" alt="기술 시연 모드: 같은 교환의 대사와 선택 근거. 양쪽의 차이, 그 차이를 먼저 보는 성향, 그 성향의 방향, 방향 일치 여부를 표로 보여 준다" width="410">
 </p>
 <p align="center">
-  <img src="qa/final-presentation/screenshots/desktop_15_tech_model.png" alt="기술 시연 모드: 같은 교환에 대한 8개 교환 성향의 수락, 거절, 보류 분포" width="410">
-  <img src="qa/final-presentation/screenshots/desktop_16_tech_bayes.png" alt="기술 시연 모드: 마음에 든다고 답한 뒤 달라진 8종 성향 가중치와 응답 기록" width="410">
+  <img src="qa/final-submission/screenshots/desktop_15_tech_model.png" alt="기술 시연 모드: 같은 교환에 대한 8개 교환 성향의 수락, 거절, 보류 분포" width="410">
+  <img src="qa/final-submission/screenshots/desktop_16_tech_bayes.png" alt="기술 시연 모드: 마음에 든다고 답한 뒤 달라진 8종 성향 가중치와 응답 기록" width="410">
 </p>
 
 이 밖에 상대 프로필 원본, 위시리스트 매칭 결과, 공식 규칙 검사, 공통 계약 JSON, 교환 결과 기록을 볼 수 있고, 준비된 시연 시나리오 17종을 같은 API로 실행하거나 마이룰 문장을 직접 넣어 해석 결과를 확인할 수 있다. 화면의 수치는 합성 프로필과 합성 성향에 대한 모델 출력이며 실제 상대가 수락할 확률이 아니다.
@@ -462,7 +464,7 @@ http://127.0.0.1:7860 에서 접속한다. 이미지 빌드와 컨테이너 기�
 
 ### 배포
 
-[render.yaml](render.yaml)을 Render의 Blueprint로 선택하면 같은 빌드·시작 명령으로 배포된다. 무료 플랜은 유휴 후 첫 요청이 느리고 재시작하면 세션이 초기화된다. **공개 배포 URL은 아직 확정되지 않았다.** 배포 절차, 시연 순서, 공개 시 주의할 경계는 [DEPLOYMENT.md](DEPLOYMENT.md)에 있다.
+[render.yaml](render.yaml)을 Render의 Blueprint로 선택하면 같은 빌드·시작 명령으로 배포된다. 무료 플랜은 유휴 후 첫 요청이 느리고 재시작하면 세션이 초기화된다. 공개 데모 https://livly-trade-helper.onrender.com 은 `main`을 이 설정으로 배포한 것이며, 2026-12-14에 배포된 주소에서 v2 모델 응답(`/api/health`, `/api/meta`)과 데스크톱·모바일 브라우저 회귀 테스트 통과를 확인했다. 배포 절차, 시연 순서, 공개 시 주의할 경계는 [DEPLOYMENT.md](DEPLOYMENT.md)에 있다.
 
 이전 모델(v1)로 되돌릴 때는 코드 변경 없이 환경 변수 `LIVLY_RELEASE_MODEL=v1`을 지정하고 다시 시작한다. 모델 파일이 없거나, 해시가 다르거나, 값이 잘못되면 서버가 기동을 중단한다(Mock으로 대체하지 않는다).
 
@@ -489,7 +491,7 @@ http://127.0.0.1:7860 에서 접속한다. 이미지 빌드와 컨테이너 기�
 | [backend/](backend/) | FastAPI 서비스: 프로필 로드와 마이룰 해석, 계약 검증, 규칙 검사, ML 호출 경계, 세션별 개인화, 캐릭터 대사 선정, 결과 기록, 릴리스 진입점 |
 | [frontend/](frontend/) | 빌드 없는 HTML·CSS·JS 화면과 도우미 캐릭터. `play.*` 일반 모드, `tech.*` 기술 시연 모드, `index.html`·`app.js` 초기 분석 대시보드 |
 | [tests/](tests/), [backend/tests/](backend/tests/) | 자동 테스트와 브라우저 회귀 테스트 |
-| [qa/final-presentation/](qa/final-presentation/) | 이 문서에 실린 화면(데스크톱·모바일·기술 시연 모드)과 촬영 스크립트 |
+| [qa/final-submission/](qa/final-submission/) | 이 문서에 실린 화면(데스크톱·모바일·기술 시연 모드)과 시연 영상 제작 스크립트. 화면 촬영 스크립트는 [qa/final-presentation/capture.py](qa/final-presentation/capture.py) |
 | [qa/](qa/) | 단계별 검증 스크립트, 집계 결과, 이전 단계의 화면 기록 |
 | `Dockerfile`, `render.yaml`, `.github/workflows/` | 배포 설정과 CI |
 

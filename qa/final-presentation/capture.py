@@ -14,6 +14,11 @@ Run against a release server (real v2 model), from the repository root:
 Sale states are read on the day of the run, so the buddy's sentence is the one for that day.
 Earlier rounds keep their own screens: qa/final-polish/screenshots, qa/ux-redesign/screenshots
 and qa/final/screenshots.
+
+The screens are written next to this file unless LIVLY_SHOT_DIR names another folder, so a
+later round can keep its own set without replacing this one:
+
+    LIVLY_SHOT_DIR=qa/final-submission/screenshots python qa/final-presentation/capture.py
 """
 import os
 from pathlib import Path
@@ -21,8 +26,8 @@ from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
 
 URL = os.environ.get("LIVLY_TEST_URL", "http://127.0.0.1:8765").rstrip("/")
-OUT = Path(__file__).parent / "screenshots"
-OUT.mkdir(exist_ok=True)
+OUT = Path(os.environ.get("LIVLY_SHOT_DIR") or Path(__file__).parent / "screenshots")
+OUT.mkdir(parents=True, exist_ok=True)
 VIEWS = (("desktop", {"viewport": {"width": 1280, "height": 800}}),
          ("mobile", {"viewport": {"width": 390, "height": 844}, "device_scale_factor": 2,
                      "is_mobile": True, "has_touch": True}))
