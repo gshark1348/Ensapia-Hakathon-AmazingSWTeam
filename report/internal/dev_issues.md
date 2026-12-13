@@ -53,7 +53,7 @@
 
 ### 새로 확인한 것
 - **"호무" 표기.** 한국어 게임 화면은 "홈"을 쓴다(팀원이 찍은 실제 게임 화면의 "홈 / 리블리 / 아일랜드" 탭). 저장소는 "호무 레벨"로 쓴다. 위치: backend/companion.py 81, 83, 294행(캐릭터 대사), backend/checks.py 88~91행(검사 문구), backend/demo_profiles.json 139행, backend/sources.py 27행, contracts/eligibility.md 7행, frontend/play.js 2곳(프로필의 "호무 Lv"), README.md 6곳. 보고서는 "홈"으로 통일했지만 화면 사진에는 "호무"가 남는다. 코드를 고치고 화면을 다시 찍으면 보고서 사진도 교체해야 한다. 관련 테스트의 기대 문자열도 함께 바꿔야 한다.
-- **팀명.** README.md 3행이 아직 "위대한숲웨팟"이다. 앱 화면과 보고서는 "위대한솦웨팟".
+- **팀명.** README.md 3행의 팀명이 확정 표기와 한 글자("숲") 달랐다. 앱 화면과 보고서는 "위대한솦웨팟". 이후 20c0ee6에서 README도 "위대한솦웨팟"으로 고쳤다.
 - **Windows에서 간헐적으로 실패하는 테스트.** `tests/test_q4_full.py`의 `test_full_and_resume_exactly_280_calls`가 이 PC에서 6회 중 5회 `PermissionError: [WinError 5]`로 실패했다. 중간 저장 파일을 임시 파일에서 최종 이름으로 바꾸는 순간 다른 프로세스(백신 등)가 파일을 잡고 있을 때 생기는 것으로 보인다. 제안: `os.replace`를 짧은 간격으로 몇 번 재시도한다. 서비스 실행 경로와는 무관하다.
 - **README의 응답 속도.** 6.6 ms와 7.8 ms는 개편 전 측정이다. 이번 재측정은 조언 API 9.3 ms와 10.5 ms, 분석 API 9.1 ms와 10.0 ms(다른 PC, Python 3.13.2).
 - **README에 팀원별 역할, 데모 주소, 시연 영상이 없다.** 보고서에도 넣지 못했다.
@@ -68,4 +68,4 @@
 - 수정 뒤 자동 테스트 212건 통과(88건 묶음 3회 연속 통과, 백엔드 124건 통과), 브라우저 회귀 테스트 통과.
 - 저장소 화면 qa/final-presentation/screenshots 35장을 저장소의 capture.py로 다시 찍었다(Edge, 이 PC). README가 이 화면을 쓴다.
 - qa/ux-redesign, qa/final-polish, qa/final의 예전 화면은 그 시점의 기록이라 다시 찍지 않았다. 예전 화면에는 "호무"가 남아 있다.
-- README.md 3행의 팀명 "위대한숲웨팟"은 그대로다.
+- README.md 3행의 팀명은 이 수정에서 바꾸지 않았다. 이후 20c0ee6에서 "위대한솦웨팟"으로 고쳤다.
