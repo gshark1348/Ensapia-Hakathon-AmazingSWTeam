@@ -1,6 +1,6 @@
 # 리블리 아일랜드 AI 교환 도우미
 
-ENSAPIA × 가천대학교 AI 해커톤 · 팀 위대한숲웨팟 · 비공식 팬 프로젝트
+ENSAPIA × 가천대학교 AI 해커톤 · 팀 위대한솦웨팟 · 비공식 팬 프로젝트
 
 [![Release QA](https://github.com/gshark1348/Ensapia-Hakathon-AmazingSWTeam/actions/workflows/q6-release.yml/badge.svg?branch=main)](https://github.com/gshark1348/Ensapia-Hakathon-AmazingSWTeam/actions/workflows/q6-release.yml)
 
